@@ -50,6 +50,10 @@ Log out, choose **Hyprland** in your login screen, and sign in. From a text cons
 
 The [first-run guide](docs/quickstart.md) walks through the whole process. If your shell cannot find `desktopctl`, use `"$HOME/.local/bin/desktopctl"`.
 
+### Restoring a personal setup
+
+This repository installs the portable Sumi desktop, including its Hyprland configuration, Quickshell bar, launcher, widgets, themes and shortcuts. It is not a byte-for-byte backup of a previous machine: personal HyprMod settings, independent Waybar, Rofi or terminal configurations, custom scripts, wallpapers, and private integrations need their own backup. Review those files before restoring them on a fresh system, especially monitor names, paths and commands. Use `~/.config/hypr/local.lua` for personal Hyprland overrides; the installer preserves unmanaged settings. See [customization and shortcuts](docs/customization.md) for the supported controls.
+
 ## Make it yours
 
 Use Appearance to change wallpapers, palettes, and motion. Add personal compositor settings to `$XDG_CONFIG_HOME/hypr/local.lua` (normally `~/.config/hypr/local.lua`); updates retain this file and other unmanaged Hyprland files. Managed defaults may be replaced after a backup.
